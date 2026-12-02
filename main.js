@@ -28,7 +28,7 @@
 
   // Active nav link on scroll
   const sections = document.querySelectorAll('section');
-  const navLinks = document.querySelectorAll('nav a');
+  const navLinks = document.querySelectorAll('.nav-links a');
   window.addEventListener('scroll', () => {
     let current = '';
     sections.forEach(s => {
